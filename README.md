@@ -1,0 +1,2 @@
+# lovable_smartwim
+Teste_lovable_smartwim
